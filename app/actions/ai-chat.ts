@@ -16,7 +16,7 @@ export async function getAIResponse(prompt: string) {
         'Authorization': `Bearer ${apiKey}`,// f字串
       },
       body: JSON.stringify({
-        model: "deepseek-ai/deepseek-v4-flash", // 替換成您選擇的 NIM 模型名稱
+        model: "deepseek-ai/deepseek-v4-pro", // 替換成您選擇的 NIM 模型名稱
         messages: [{ role: "user", content: prompt }],
         temperature: 0.5,
         max_tokens: 1024,
